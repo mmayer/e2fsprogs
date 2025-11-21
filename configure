@@ -13093,6 +13093,24 @@ printf "%s\n" "#define HAVE_INTPTR_T 1" >>confdefs.h
 
 fi
 
+ac_fn_c_check_type "$LINENO" "struct fsverity_read_metadata_arg" "ac_cv_type_struct_fsverity_read_metadata_arg" "#include <linux/fsverity.h>
+"
+if test "x$ac_cv_type_struct_fsverity_read_metadata_arg" = xyes
+then :
+
+printf "%s\n" "#define HAVE_FSVERITY_READ_METADATA_ARG 1" >>confdefs.h
+
+fi
+
+ac_fn_c_check_type "$LINENO" "struct fsverity_descriptor" "ac_cv_type_struct_fsverity_descriptor" "#include <linux/fsverity.h>
+"
+if test "x$ac_cv_type_struct_fsverity_descriptor" = xyes
+then :
+
+printf "%s\n" "#define HAVE_FSVERITY_DESCRIPTOR 1" >>confdefs.h
+
+fi
+
 { printf "%s\n" "$as_me:${as_lineno-$LINENO}: checking whether struct stat has a st_flags field" >&5
 printf %s "checking whether struct stat has a st_flags field... " >&6; }
 if test ${e2fsprogs_cv_struct_st_flags+y}

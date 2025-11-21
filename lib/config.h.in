@@ -127,6 +127,12 @@
 /* Define to 1 if you have the `fstat64' function. */
 #undef HAVE_FSTAT64
 
+/* Define to 1 if struct fsverity_descriptor is declared */
+#undef HAVE_FSVERITY_DESCRIPTOR
+
+/* Define to 1 if struct fsverity_read_metadata_arg is declared */
+#undef HAVE_FSVERITY_READ_METADATA_ARG
+
 /* Define to 1 if you have the `fsync' function. */
 #undef HAVE_FSYNC
 
