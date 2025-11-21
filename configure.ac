@@ -1177,6 +1177,16 @@ dnl
 AC_CHECK_HEADERS([inttypes.h])
 AC_CHECK_TYPES(intptr_t)
 dnl
+dnl Check if we need to declare some newer kernel structs ourselves
+dnl
+AC_CHECK_TYPE(struct fsverity_descriptor,[AC_DEFINE(HAVE_FSVERITY_DESCRIPTOR, 1,
+		[Define to 1 if struct fsverity_descriptor is declared])],,
+		[#include <linux/fsverity.h>])
+AC_CHECK_TYPE(struct fsverity_read_metadata_arg,
+		[AC_DEFINE(HAVE_FSVERITY_READ_METADATA_ARG, 1,
+		[Define to 1 if struct fsverity_read_metadata_arg is declared])],,
+		[#include <linux/fsverity.h>])
+dnl
 dnl See if struct stat has a st_flags field, in which case we can get file
 dnl flags somewhat portably.  Also check for the analogous setter, chflags().
 dnl

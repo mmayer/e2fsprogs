@@ -45,6 +45,8 @@
 
 #include "create_inode_libarchive.h"
 
+#include "kern_compat.h"
+
 /* 64KiB is the minimum blksize to best minimize system call overhead. */
 #define COPY_FILE_BUFLEN	65536
 
